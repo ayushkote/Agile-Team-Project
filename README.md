@@ -6,11 +6,11 @@ This is a mini project developed as part of the Agile Processes practical.
 ## Project Objective
 To understand Agile methodology and learn team collaboration using GitHub.\
 ## Team Members
-1. Student Name 1
-2. Student Name 2
-3. Student Name 3
-4. Student Name 4
-5. Student Name 5
+1. Ayush Kote
+2. Keshav Chavhan
+3. Niranjan Khandage
+4. Prasad Gaikwad
+5. Imran Shaikh
 ## Project Domain
 Web Application
 ## Technologies Used 
